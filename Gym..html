@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="Gym.css">
+    <link rel="stylesheet" href="css/Gym.css">
     <script src="https://kit.fontawesome.com/f30fac2c61.js" crossorigin="anonymous"></script>
 <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Catamaran:wght@200&family=Courgette&family=Edu+TAS+Beginner:wght@700&family=Lato:wght@300;900&family=Mukta:wght@700&family=Mulish:wght@300&family=Open+Sans&family=PT+Sans:ital,wght@1,700&family=Poppins:wght@300&family=Raleway:wght@100&family=Roboto&family=Roboto+Condensed:wght@700&family=Roboto+Slab&display=swap" rel="stylesheet">
 </head>
@@ -14,20 +14,20 @@
             <div class="logo">
                 <h1>GetFit's</h1>
             </div>
-            <ul>
+            <ul id="navLinks">
                 <li>
                     <a href="#home" id="homes" onclick="home()">HOME</a>
                     <a href="#program" id="programs" onclick="program()">PROGRAM</a>
                     <a href="#plan" id="plans" onclick="plan()">PLAN</a>
                     <a href="#blog" id="blogs" onclick="blog()">BLOG</a>
                     <a href="#contact" id="contacts" onclick="contact()">CONTACT US</a>
-                    <button>Join Now</button>
-
+                    
+                    <a href="login.html" class="nav-button" id="navJoinBtn">Join Now</a>
+                    <a href="profile.html" class="nav-button-profile" id="navProfileBtn" style="display: none;">Profile</a>
+                    <a href="#" class="nav-button" id="navLogoutBtn" style="display: none;">Log Out</a>
                 </li>
             </ul>
         </nav>
-
-        <!-- main -->
 
         <div class="home" id="home">
             <div class="homeText">
@@ -35,12 +35,10 @@
                 <h3>Once You See Result, It Becomes An Addiction</h3>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias,<br>
                     culpa ipsam.adipisicing elit. Alias, culpa ipsam.</p>
-                <button>Join Now</button>
+                <a href="login.html" class="home-button">Join Now</a>
             </div>
-            <img src="men.png" alt="">
+            <img src="assets/men.png" alt="">
         </div>
-
-        <!-- program -->
 
         <div class="program" id="program">
             <div class="head">
@@ -48,21 +46,19 @@
             </div>
             <div class="ourProgram">
                 <div class="crd">
-                    <img src="dance.webp" alt="">
+                    <img src="assets/dance.webp" alt="">
                     <h3>Dance</h3>
                 </div>
                 <div class="crd">
-                    <img src="cardio.webp" alt="">
+                    <img src="assets/cardio.webp" alt="">
                     <h3>Cardio</h3>
                 </div>
                 <div class="crd">
-                    <img src="heavy.webp" alt="">
+                    <img src="assets/heavy.webp" alt="">
                     <h3>Heavy Weight</h3>
                 </div>
             </div>
         </div>
-
-        <!-- plans -->
 
         <div class="plan" id="plan">
             <div class="head">
@@ -110,15 +106,13 @@
             </div>
         </div>
 
-        <!-- blog -->
-
         <div class="blog" id="blog">
             <div class="head">
                 <h1>Our <span>Blog's</span></h1>
             </div>
             <div class="ourBlog">
                 <div class="blogCard">
-                    <img src="blog1.jpg" alt="">
+                    <img src="assets/blog1.jpg" alt="">
                     <div class="blogText">
                         <h3>How To Make Abs ?</h3>
                         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Unde mollitia distinctio quas.</p>
@@ -126,7 +120,7 @@
                     </div>
                 </div>
                 <div class="blogCard">
-                    <img src="blog4.jpg" alt="">
+                    <img src="assets/blog4.jpg" alt="">
                     <div class="blogText">
                         <h3>How To Make Abs ?</h3>
                         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Unde mollitia distinctio quas.</p>
@@ -134,7 +128,7 @@
                     </div>
                 </div>
                 <div class="blogCard">
-                    <img src="blog5.jpg" alt="">
+                    <img src="assets/blog5.jpg" alt="">
                     <div class="blogText">
                         <h3>How To Make Abs ?</h3>
                         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Unde mollitia distinctio quas.</p>
@@ -143,8 +137,6 @@
                 </div>
             </div>
         </div>
-        <!-- contact -->
-
         <div class="contact" id="contact">
             <div class="head">
                 <h1>Let's <span>Begin ...</span></h1>
@@ -155,7 +147,7 @@
                     <h1>Let's Go...</h1>
                     <h2>Start Your Journey Now!                    </h2>
                 </div>
-                <img src="girl.png" alt="">
+                <img src="assets/girl.png" alt="">
             </div>
 
             <div class="contactUs">
@@ -166,8 +158,6 @@
 
             </div>
         </div>
-
-        <!-- footer -->
 
         <div class="footer" >
             <div class="footerText">
@@ -212,6 +202,6 @@
 
          
     </div>
-    <script src="Gym.js"></script>
+    <script src="js/Gym.js"></script>
 </body>
-</html> 
+</html>

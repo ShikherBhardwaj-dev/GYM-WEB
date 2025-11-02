@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - GetFit's</title>
+    
+    <link rel="stylesheet" href="css/Gym.css">
+    <link rel="stylesheet" href="css/profile.css">
+
+    <script src="https://kit.fontawesome.com/f30fac2c61.js" crossorigin="anonymous"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Catamaran:wght@200&family=Courgette&family=Edu+TAS+Beginner:wght@700&family=Lato:wght@300;900&family=Mukta:wght@700&family=Mulish:wght@300&family=Open+Sans&family=PT+Sans:ital,wght@1,700&family=Poppins:wght@300&family=Raleway:wght@100&family=Roboto&family=Roboto+Condensed:wght@700&family=Roboto+Slab&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        
+        <nav>
+            <div class="logo">
+                <h1>GetFit's</h1>
+            </div>
+            <ul>
+                <li>
+                    <a href="Gym..html#home">HOME</a>
+                    <a href="Gym..html#program">PROGRAM</a>
+                    <a href="Gym..html#plan">PLAN</a>
+                    <a href="Gym..html#blog">BLOG</a>
+                    <a href="Gym..html#contact">CONTACT US</a>
+                    <a href="profile.html" id="profile-link" style="color: rgb(20, 251, 20);">PROFILE</a>
+                    <button id="logoutButton">Log Out</button> 
+                </li>
+            </ul>
+        </nav>
+
+        <div class="profile-container" id="profile">
+            <div class="profile-header">
+                
+                <div class="profile-avatar" id="avatarContainer">
+                    <img src="https" alt="Profile Picture" id="profileAvatarImg">
+                    <div class="avatar-edit-overlay" id="openAvatarModal">
+                        <i class="fa-solid fa-camera"></i>
+                        <span>Change</span>
+                    </div>
+                </div>
+
+                <div class="profile-info">
+                    <h2>Welcome back,</h2>
+                    <h1 id="profileUsername">Alex Johnson</h1>
+                    <p>Member ID: #88301</p>
+                </div>
+            </div>
+
+            <div class="profile-widgets">
+                
+                <div class="widget">
+                    <div class="widget-header">
+                        <i class="fa-solid fa-diamond"></i>
+                        <h3>Membership</h3>
+                    </div>
+                    <div class="widget-content">
+                        <p><strong>Current Plan:</strong> <span id="profilePlanName">Premium Package</span></p>
+                        <p><strong>Status:</strong> <span class="status-active">Active</span></p>
+                        <p><strong>Next Billing Date:</strong> <span id="profileBillingDate">28 Nov, 2025</span></p>
+                        <a href="#" class="widget-link" id="managePlanLink">Manage Subscription</a>
+                    </div>
+                </div>
+
+                <div class="widget">
+                    <div class="widget-header">
+                        <i class="fa-solid fa-bullseye"></i>
+                        <h3>My Fitness Goals</h3>
+                    </div>
+                    <div class="widget-content">
+                        <ul class="goals-list" id="goalsList">
+                            </ul>
+                         <a href="#" class="widget-link" id="editGoalsLink">Edit Goals</a>
+                    </div>
+                </div>
+
+                <div class="widget">
+                    <div class="widget-header">
+                        <i class="fa-solid fa-ruler-combined"></i>
+                        <h3>My Stats</h3>
+                    </div>
+                    <div class="widget-content">
+                        <div class="stats-grid">
+                            <div>
+                                <label>Height</label>
+                                <p id="statHeight">--</p>
+                            </div>
+                            <div>
+                                <label>Weight</label>
+                                <p id="statWeight">--</p>
+                            </div>
+                            <div>
+                                <label>Age</label>
+                                <p id="statAge">--</p>
+                            </div>
+                        </div>
+                        <a href="#" class="widget-link" id="editInfoLink">Edit Stats</a>
+                    </div>
+                </div>
+
+                <div class="widget">
+                    <div class="widget-header">
+                        <i class="fa-solid fa-trophy"></i>
+                        <h3>Personal Records</h3>
+                    </div>
+                    <div class="widget-content">
+                        <ul class="pr-list" id="prList">
+                            </ul>
+                        <a href="#" class="widget-link" id="editPRsLink">Update PRs</a>
+                    </div>
+                </div>
+
+                <div class="widget">
+                    <div class="widget-header">
+                        <i class="fa-solid fa-tape"></i>
+                        <h3>Measurements (cm)</h3>
+                    </div>
+                    <div class="widget-content">
+                        <div class="stats-grid">
+                            <div>
+                                <label>Chest</label>
+                                <p id="statChest">--</p>
+                            </div>
+                            <div>
+                                <label>Waist</label>
+                                <p id="statWaist">--</p>
+                            </div>
+                            <div>
+                                <label>Hips</label>
+                                <p id="statHips">--</p>
+                            </div>
+                        </div>
+                        <a href="#" class="widget-link" id="editMeasurementLink">Update Measurements</a>
+                    </div>
+                </div>
+
+                <div class="widget full-width">
+                    <div class="widget-header">
+                        <i class="fa-solid fa-calendar-days"></i>
+                        <h3>My Weekly Schedule</h3>
+                    </div>
+                    <div class="widget-content">
+                        <div class="schedule-grid">
+                            <div class="day-cell">
+                                <strong>MON</strong>
+                                <p>Heavy Weight</p>
+                                <span>6:00 PM</span>
+                            </div>
+                            <div class="day-cell">
+                                <strong>TUE</strong>
+                                <p>Cardio</p>
+                                <span>7:00 PM</span>
+                            </div>
+                            <div class="day-cell day-off">
+                                <strong>WED</strong>
+                                <p>Rest Day</p>
+                            </div>
+                            <div class="day-cell">
+                                <strong>THU</strong>
+                                <p>Heavy Weight</p>
+                                <span>6:00 PM</span>
+                            </div>
+                            <div class="day-cell">
+                                <strong>FRI</strong>
+                                <p>Dance</p>
+                                <span>7:30 PM</span>
+                            </div>
+                            <div class="day-cell">
+                                <strong>SAT</strong>
+                                <p>Cardio</p>
+                                <span>10:00 AM</span>
+                            </div>
+                            <div class="day-cell day-off">
+                                <strong>SUN</strong>
+                                <p>Rest Day</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="goalsModal" class="modal">
+            <div class="modal-content">
+                <span class="modal-close" id="closeGoalsModal">&times;</span>
+                <h2>Edit Your Goals</h2>
+                <p>Enter each goal on a new line.</p>
+                <textarea id="goalsTextarea" rows="6"></textarea>
+                <button id="saveGoalsButton" class="modal-save-btn">Save Goals</button>
+            </div>
+        </div>
+
+        <div id="planModal" class="modal">
+            <div class="modal-content">
+                <span class="modal-close" id="closePlanModal">&times;</span>
+                <h2>Manage Your Plan</h2>
+                <p>Select your new membership plan.</p>
+                <select id="planSelect">
+                    <option value="Basic Package">Basic Package</option>
+                    <option value="Premium Package">Premium Package</option>
+                    <option value="Diamond Package">Diamond Package</option>
+                </select>
+                <button id="savePlanButton" class="modal-save-btn">Save Plan</button>
+            </div>
+        </div>
+        
+        <div id="avatarModal" class="modal">
+            <div class="modal-content">
+                <span class="modal-close" id="closeAvatarModal">&times;</span>
+                <h2>Update Profile Picture</h2>
+                <p>Choose a new image to upload.</p>
+                <input type="file" id="avatarUpload" accept="image/png, image/jpeg">
+                <p id="avatarUploadStatus" style="color: silver; margin-top: 15px;"></p>
+            </div>
+        </div>
+
+        <div id="infoModal" class="modal">
+            <div class="modal-content">
+                <span class="modal-close" id="closeInfoModal">&times;</span>
+                <h2>Update Your Stats</h2>
+                <div class="input-group">
+                    <label for="infoHeight">Height (cm)</label>
+                    <input type="number" id="infoHeight" placeholder="e.g., 180">
+                </div>
+                <div class="input-group">
+                    <label for="infoWeight">Weight (kg)</label>
+                    <input type="number" id="infoWeight" placeholder="e.g., 75">
+                </div>
+                <div class="input-group">
+                    <label for="infoAge">Age</label>
+                    <input type="number" id="infoAge" placeholder="e.g., 25">
+                </div>
+                <button id="saveInfoButton" class="modal-save-btn">Save Stats</button>
+            </div>
+        </div>
+
+        <div id="prModal" class="modal">
+            <div class="modal-content">
+                <span class="modal-close" id="closePRModal">&times;</span>
+                <h2>Update Personal Records</h2>
+                <div class="input-group">
+                    <label for="prBench">Bench Press (kg)</label>
+                    <input type="number" id="prBench" placeholder="e.g., 100">
+                </div>
+                <div class="input-group">
+                    <label for="prSquat">Squat (kg)</label>
+                    <input type="number" id="prSquat" placeholder="e.g., 140">
+                </div>
+                <div class="input-group">
+                    <label for="prDeadlift">Deadlift (kg)</label>
+                    <input type="number" id="prDeadlift" placeholder="e.g., 180">
+                </div>
+                <button id="savePRsButton" class="modal-save-btn">Save PRs</button>
+            </div>
+        </div>
+
+        <div id="measurementModal" class="modal">
+            <div class="modal-content">
+                <span class="modal-close" id="closeMeasurementModal">&times;</span>
+                <h2>Update Measurements</h2>
+                <div class="input-group">
+                    <label for="inputChest">Chest (cm)</label>
+                    <input type="number" id="inputChest" placeholder="e.g., 102">
+                </div>
+                <div class="input-group">
+                    <label for="inputWaist">Waist (cm)</label>
+                    <input type="number" id="inputWaist" placeholder="e.g., 85">
+                </div>
+                <div class="input-group">
+                    <label for="inputHips">Hips (cm)</label>
+                    <input type="number" id="inputHips" placeholder="e.g., 98">
+                </div>
+                <button id="saveMeasurementButton" class="modal-save-btn">Save Measurements</button>
+            </div>
+        </div>
+
+        <div class="footer" >
+            <div class="footerText">
+                <h2>About us</h2>
+                <p>Lorem ipsum dolor sit amet consectetur <br>
+                    adipisicing elit. Cupiditate voluptatem <br>
+                    necessitatibus atque sapiente quia asper?<br>
+                    Beatae voluptates dicta fuga dolorum<br>
+                    nihil fugit.</p>
+            </div>
+            <div class="footerText">
+                <h2>Plans</h2>
+                <p>Transaarent</p>
+                <p>Account</p>
+                <p>Valid</p>
+                <p>Ends</p>
+            </div>
+            <div class="footerText">
+                <h2>Contact US</h2>
+                <p>Membership</p>
+                <p>Plan</p>
+                <p>Diamond Plan</p>
+                <p>Join Now</p>
+            </div>
+            <div class="footerText">
+                <h2>Program</h2>
+                <p>Dance</p>
+                <p>Cardio</p>
+                <p>Cardio</p>
+                <p>Cardio</p>
+            </div>
+        </div>
+
+    </div>
+    
+    <script src="js/profile.js"></script>
+</body>
+</html>

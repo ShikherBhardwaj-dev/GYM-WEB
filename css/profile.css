@@ -1,0 +1,472 @@
+/*
+ * STYLES FOR THE NEW profile.html PAGE
+ * This file should be linked IN ADDITION to Gym.css
+ */
+
+/* Main Profile Container */
+.profile-container {
+    padding-top: 100px; /* Adjust based on your fixed nav height */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 60px; /* Space before footer */
+}
+
+/* Profile Header Section */
+.profile-header {
+    display: flex;
+    align-items: center;
+    background-color: rgb(36, 35, 35); /* Match plan card color */
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+
+.profile-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: rgb(1, 1, 14); /* Dark background */
+    border: 4px solid rgb(55, 248, 55); /* Accent border */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 30px;
+}
+
+.profile-avatar .fa-user {
+    font-size: 60px;
+    color: rgb(55, 248, 55); /* Accent color */
+}
+
+.profile-info h2 {
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: silver;
+}
+
+.profile-info h1 {
+    font-size: 3rem;
+    color: rgb(55, 248, 55); /* Accent color */
+    margin-top: -10px;
+}
+
+.profile-info p {
+    font-size: 1rem;
+    color: silver;
+    margin-top: 5px;
+}
+
+/* Widgets Layout */
+.profile-widgets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.widget {
+    background-color: rgb(36, 35, 35); /* Match plan card color */
+    border-radius: 8px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.widget.full-width {
+    grid-column: 1 / -1; /* Make this widget span full width */
+}
+
+.widget-header {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgb(70, 70, 70);
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.widget-header i {
+    font-size: 24px;
+    color: orange; /* Match plan icon color */
+    margin-right: 15px;
+    width: 30px;
+    text-align: center;
+}
+
+.widget-header h3 {
+    font-size: 1.5rem;
+    color: rgb(58, 249, 58); /* Accent color */
+}
+
+.widget-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.widget-content p {
+    color: silver;
+    line-height: 1.7;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.widget-content p strong {
+    color: white;
+}
+
+.status-active {
+    color: rgb(58, 249, 58);
+    font-weight: bold;
+}
+
+.widget-link {
+    color: orange;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: auto; /* Pushes link to the bottom */
+    padding-top: 10px;
+}
+
+.widget-link:hover {
+    text-decoration: underline;
+}
+
+/* Goals List Styling */
+.goals-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.goals-list li {
+    display: flex;
+    align-items: center;
+    font-size: 1.1rem;
+    color: silver;
+    margin-bottom: 15px;
+}
+
+.goals-list li i {
+    font-size: 20px;
+    margin-right: 15px;
+    color: rgb(58, 249, 58); /* Active goal color */
+}
+
+/* Schedule Grid Styling */
+.schedule-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+}
+
+.day-cell {
+    background-color: rgb(42, 41, 41); /* Match blog card color */
+    border-radius: 4px;
+    padding: 15px;
+    text-align: center;
+}
+
+.day-cell strong {
+    color: rgb(58, 249, 58);
+    font-size: 1.2rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.day-cell p {
+    color: white;
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.day-cell span {
+    font-size: 0.9rem;
+    color: silver;
+}
+
+.day-cell.day-off {
+    background-color: rgb(25, 25, 26);
+}
+
+.day-cell.day-off p {
+    color: silver;
+}
+
+
+/* Responsive Adjustments */
+
+@media (max-width: 768px) {
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-avatar {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    .profile-info h1 {
+        font-size: 2.5rem;
+    }
+
+    .schedule-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .profile-widgets {
+        grid-template-columns: 1fr;
+    }
+
+    .schedule-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/*
+ * ==============================================
+ * STYLES FOR MODALS (Add to end of profile.css)
+ * ==============================================
+ */
+
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 100; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgb(0,0,0); /* Fallback color */
+    background-color: rgba(0,0,0,0.6); /* Black w/ opacity */
+    padding-top: 60px;
+}
+
+.modal-content {
+    background-color: rgb(36, 35, 35);
+    margin: 5% auto;
+    padding: 30px;
+    border: 1px solid #888;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 8px;
+    position: relative;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.modal-close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+
+.modal-close:hover,
+.modal-close:focus {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.modal-content h2 {
+    color: rgb(55, 248, 55);
+    margin-bottom: 15px;
+}
+.modal-content p {
+    color: silver;
+    margin-bottom: 20px;
+}
+
+.modal-content textarea,
+.modal-content select {
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(1, 1, 14);
+    border: 2px solid rgb(70, 70, 70);
+    border-radius: 4px;
+    color: white;
+    font-size: 1rem;
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 20px;
+}
+
+.modal-content textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.modal-save-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 4px;
+    background-color: rgb(4, 180, 4);
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.modal-save-btn:hover {
+    background-color: rgb(31, 224, 31);
+}
+/*
+ * ==============================================
+ * NEW STYLES FOR PROFILE UPGRADES
+ * (Add to end of profile.css)
+ * ==============================================
+ */
+
+/* New Avatar Styles */
+.profile-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid rgb(55, 248, 55);
+    position: relative;
+    cursor: pointer;
+    overflow: hidden; /* Ensures image fits */
+}
+
+#profileAvatarImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Prevents image stretching */
+}
+
+.avatar-edit-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40%; /* Show at bottom */
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 0.9rem;
+    opacity: 0; /* Hidden by default */
+    transition: opacity 0.3s ease;
+}
+
+.profile-avatar:hover .avatar-edit-overlay {
+    opacity: 1; /* Show on hover */
+}
+
+.avatar-edit-overlay i {
+    font-size: 1rem;
+    margin-bottom: 2px;
+}
+
+/* New Personal Info Widget */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stats-grid label {
+    font-size: 0.9rem;
+    color: silver;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.stats-grid p {
+    font-size: 1.8rem;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+/* New PR Widget */
+.pr-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.pr-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.1rem;
+    color: silver;
+    padding: 12px 0;
+    border-bottom: 1px solid rgb(50, 50, 50);
+}
+
+.pr-list li:first-child {
+    padding-top: 0;
+}
+
+.pr-list li:last-child {
+    border-bottom: none;
+}
+
+.pr-list li span {
+    color: white;
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+/* New Modal Input Groups */
+.modal-content .input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+.modal-content .input-group label {
+    display: block;
+    color: silver;
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+.modal-content .input-group input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(1, 1, 14);
+    border: 2px solid rgb(70, 70, 70);
+    border-radius: 4px;
+    color: white;
+    font-size: 1rem;
+    /* Remove number input spinners */
+    -moz-appearance: textfield;
+}
+.modal-content .input-group input::-webkit-outer-spin-button,
+.modal-content .input-group input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Avatar Upload Input */
+#avatarUpload {
+    width: 100%;
+    font-size: 1rem;
+    color: silver;
+    background-color: rgb(1, 1, 14);
+    border: 2px dashed rgb(70, 70, 70);
+    padding: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#avatarUpload::file-selector-button {
+    background-color: rgb(4, 180, 4);
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 15px;
+}

@@ -36,20 +36,41 @@ nav ul{
     margin-left: 33px;
     color: rgb(42, 250, 42);
 }
-ul li button{
+/* Style for the "Join Now" and "Log Out" links as buttons */
+.nav-button {
+    display: inline-block;
     width: 100px;
     height: 33px;
+    line-height: 33px; /* Vertically center text */
+    text-align: center;
     background-color: rgb(4, 180, 4);
     border: none;
     color: white;
     font-size: 18px;
+    text-decoration: none;
+    margin-left: 22px; /* Add margin like other links */
+    transition: all 0.3s ease;
 }
- ul li button:hover{
+
+.nav-button:hover {
     border: 2px solid white;
     background-color: transparent;
     color: rgb(20, 251, 20);
     cursor: pointer;
- }
+    line-height: 29px; /* Adjust for 2px border */
+}
+
+/* Style for the "Profile" link */
+.nav-button-profile {
+    margin-inline: 22px;
+    text-decoration: none;
+    color: rgb(20, 251, 20); /* Make it stand out */
+    font-weight: bold;
+}
+.nav-button-profile:hover {
+    color: white;
+    border-bottom: 2px solid white;
+}
   ul li a:hover{
     color: rgb(20, 251, 20);
     border-bottom: 2px solid rgb(20, 251, 20); ;
@@ -83,21 +104,26 @@ ul li button{
     margin-top: 22px;
     color: silver;
   }
-  .homeText button{
+  .home-button {
+    display: inline-block;
     margin-top: 22px;
     font-size: 22px;
     width: 140px;
     height: 40px;
+    line-height: 40px; /* Center text */
+    text-align: center;
+    text-decoration: none;
     background-color: green;
     color: white;
     border: none;
-  }
-  .homeText button:hover{
+    transition: all 0.3s ease;
+}
+.home-button:hover{
     border: 2px solid white;
     background-color: transparent;
     color: rgb(23, 252, 23);
-
-  }
+    line-height: 36px; /* Adjust for border */
+}
 
   .head{
     text-align: center;
