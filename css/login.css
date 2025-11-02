@@ -1,0 +1,117 @@
+/* Styles for login.html */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: rgb(1, 1, 14);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+.logo-header {
+    margin-bottom: 30px;
+}
+
+.logo-link {
+    font-size: 3rem;
+    color: rgb(42, 250, 42);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.form-box {
+    background-color: rgb(36, 35, 35);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Form Toggling */
+.form-content {
+    display: none; /* Hide forms by default */
+}
+.form-content.active-form {
+    display: block; /* Show the active one */
+}
+
+h2 {
+    color: rgb(55, 248, 55);
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    color: silver;
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(1, 1, 14);
+    border: 2px solid rgb(70, 70, 70);
+    border-radius: 4px;
+    color: white;
+    font-size: 1rem;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    outline: none;
+    border-color: rgb(55, 248, 55);
+}
+
+.form-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 4px;
+    background-color: rgb(4, 180, 4);
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.form-btn:hover {
+    background-color: rgb(31, 224, 31);
+}
+
+.form-toggle-link {
+    margin-top: 25px;
+    color: silver;
+}
+
+.form-toggle-link a {
+    color: orange;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.form-toggle-link a:hover {
+    text-decoration: underline;
+}
