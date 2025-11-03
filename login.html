@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login - GetFit's</title>
     <link rel="stylesheet" href="css/login.css">
-    
     <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -14,50 +13,47 @@
             <a href="Gym..html" class="logo-link">GetFit's</a>
         </div>
         
-        <div class="form-box" id="formBox">
+        <div class="form-box">
             
-            <form id="loginForm" class="form-content active-form">
-                <h2>Login</h2>
+            <div id="loginForm" class="form-content active-form">
+                <h2>Member Login</h2>
                 <div class="input-group">
                     <label for="loginUsername">Username</label>
-                    <input type="text" id="loginUsername" required>
+                    <input type="text" id="loginUsername" placeholder="Enter your username">
                 </div>
                 <div class="input-group">
                     <label for="loginPassword">Password</label>
-                    <input type="password" id="loginPassword" required>
+                    <input type="password" id="loginPassword" placeholder="Enter your password">
                 </div>
-                <button type="submit" class="form-btn">Login</button>
+                <button type="button" class="form-btn" onclick="login()">Login</button>
                 <p class="form-toggle-link">
-                    No account? <a href="#" id="showSignup">Sign Up</a>
+                    Not a member? <a href="#" id="showSignup">Create an Account</a>
                 </p>
-            </form>
+            </div>
 
-            <form id="signupForm" class="form-content">
-                <h2>Sign Up</h2>
+            <div id="signupForm" class="form-content">
+                <h2>Create Account</h2>
                 <div class="input-group">
                     <label for="signupUsername">Username</label>
-                    <input type="text" id="signupUsername" required>
+                    <input type="text" id="signupUsername" placeholder="Choose a username">
                 </div>
                 <div class="input-group">
                     <label for="signupPassword">Password</label>
-                    <input type="password" id="signupPassword" required>
+                    <input type="password" id="signupPassword" placeholder="Create a password">
                 </div>
                 <div class="input-group">
-                    <label for="signupPlan">Choose Plan</label>
-                    <select id="signupPlan">
-                        <option value="Basic Package">Basic Package</option>
-                        <option value="Premium Package" selected>Premium Package</option>
-                        <option value="Diamond Package">Diamond Package</option>
-                    </select>
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" placeholder="Confirm your password">
                 </div>
-                <button type="submit" class="form-btn">Create Account</button>
+                <button type="button" class="form-btn" onclick="signup()">Create Account</button>
                 <p class="form-toggle-link">
                     Already have an account? <a href="#" id="showLogin">Login</a>
                 </p>
-            </form>
+            </div>
+
         </div>
     </div>
 
-    <script src="js/auth.js"></script>
+    <script src="js/login.js"></script>
 </body>
 </html>
