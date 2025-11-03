@@ -1,4 +1,4 @@
- *{
+*{
     margin: 0%;
     padding: 0%;
  }
@@ -36,7 +36,7 @@ nav ul{
     margin-left: 33px;
     color: rgb(42, 250, 42);
 }
-/* Style for the "Join Now" and "Log Out" links as buttons */
+/* Style for the "Join Now" link in the nav */
 .nav-button {
     display: inline-block;
     width: 100px;
@@ -60,17 +60,6 @@ nav ul{
     line-height: 29px; /* Adjust for 2px border */
 }
 
-/* Style for the "Profile" link */
-.nav-button-profile {
-    margin-inline: 22px;
-    text-decoration: none;
-    color: rgb(20, 251, 20); /* Make it stand out */
-    font-weight: bold;
-}
-.nav-button-profile:hover {
-    color: white;
-    border-bottom: 2px solid white;
-}
   ul li a:hover{
     color: rgb(20, 251, 20);
     border-bottom: 2px solid rgb(20, 251, 20); ;
@@ -104,6 +93,7 @@ nav ul{
     margin-top: 22px;
     color: silver;
   }
+  /* Style for the "Join Now" link in the home section */
   .home-button {
     display: inline-block;
     margin-top: 22px;

@@ -1,5 +1,5 @@
 /* Styles for login.html */
-* {
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -38,15 +38,20 @@ body {
     padding: 40px;
     border-radius: 8px;
     box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.4);
+    /* This new line prevents jitter */
+    overflow: hidden;
 }
 
-/* Form Toggling */
+/* --- NEW STYLES FOR TOGGLING --- */
 .form-content {
-    display: none; /* Hide forms by default */
+    display: none; /* Hide all forms by default */
 }
-.form-content.active-form {
-    display: block; /* Show the active one */
+
+.active-form {
+    display: block; /* Show only the active form */
 }
+/* --- END NEW STYLES --- */
+
 
 h2 {
     color: rgb(55, 248, 55);
@@ -66,8 +71,7 @@ h2 {
     font-size: 1rem;
 }
 
-.input-group input,
-.input-group select {
+.input-group input {
     width: 100%;
     padding: 12px;
     background-color: rgb(1, 1, 14);
@@ -77,13 +81,13 @@ h2 {
     font-size: 1rem;
 }
 
-.input-group input:focus,
-.input-group select:focus {
+.input-group input:focus {
     outline: none;
     border-color: rgb(55, 248, 55);
 }
 
 .form-btn {
+    display: block;
     width: 100%;
     padding: 14px;
     border: none;
@@ -94,6 +98,7 @@ h2 {
     font-weight: bold;
     cursor: pointer;
     margin-top: 10px;
+    text-decoration: none;
     transition: background-color 0.3s ease;
 }
 
